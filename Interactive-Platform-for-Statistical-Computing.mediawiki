@@ -61,7 +61,7 @@ For, the complete list of commit, visit: https://github.com/shubhamkmr47/Helikar
 
 
 ==Future Works==
-Presently, the tool is in its beta version and is ready for deployment. There are certain work which is planned to be done in the future along side the testing phase. 
+Presently, the tool is in its beta version and is ready for deployment. There are certain work which is planned to be done in the future alongside the testing phase. 
 
 User Management
 * User registration
