@@ -14,7 +14,7 @@ The tool has been deployed and is currently in its beta phase.
 
 '''Mentor:''' Dr. Akram Mohammed
 
-Following are the salient features of the that are implemented in this project. Most of the features are successfully done and merged. While there are certain new features which were also introduced during the course of project. 
+Following are the salient features that are implemented in this project. Most of the features are successfully done and merged. While there are certain new features which were also introduced during the course of project. 
 
 For, the complete list of commit, visit: https://github.com/shubhamkmr47/Helikar/commits/master 
 
