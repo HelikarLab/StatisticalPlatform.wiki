@@ -56,7 +56,7 @@ For, the complete list of commit, visit: https://github.com/shubhamkmr47/Helikar
 |-
 | [https://github.com/shubhamkmr47/Helikar/commit/7830b334cb1600c97e210b6f667d5c1bd50ecb3c dashboard] || <center><span style="color:green">✔</span></center>
 |-
-| [https://github.com/HelikarLab/StatisticalPlatform/commit/dd317d454a8470a8c9b4d6182732b2d6f91a708f R scripts view ans sample inputs] || <center><span style="color:green">✔</span></center>
+| [https://github.com/HelikarLab/StatisticalPlatform/commit/dd317d454a8470a8c9b4d6182732b2d6f91a708f R scripts view and sample inputs] || <center><span style="color:green">✔</span></center>
 |}
 
 
