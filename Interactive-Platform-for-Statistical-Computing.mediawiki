@@ -22,7 +22,7 @@ For, the complete list of commit, visit: https://github.com/shubhamkmr47/Helikar
 |-
 ! Commit Description !! Merged Status
 |-
-| [https://github.com/shubhamkmr47/Helikar/commit/b14a5dc932d37ddcf3126324a77be74afc6e4384 heirarichal clustring dendogram] || ✔
+| [https://github.com/shubhamkmr47/Helikar/commit/b14a5dc932d37ddcf3126324a77be74afc6e4384 hierarchical clustering dendogram] || ✔
 |-
 | [https://github.com/shubhamkmr47/Helikar/commit/af86925eab9c27348ea7fe782ae98a549a3952fd kmeans clustering] || <center><span style="color:green">✔</span></center>
 |-
