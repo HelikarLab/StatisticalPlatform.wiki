@@ -36,7 +36,7 @@ For, the complete list of commit, visit: https://github.com/shubhamkmr47/Helikar
 |-
 | [https://github.com/shubhamkmr47/Helikar/commit/b6d635cbdb563f15949bc3b6a7bec860fdc8d3c9 correlation and covariance matrix] || <center><span style="color:green">✔</span></center>
 |-
-| [https://github.com/shubhamkmr47/Helikar/commit/d58f18a7f4e047f8db340e990c7100d2f058e59d simple, group and stack bar chart] || <center><span style="color:green">✔</span></center>
+| [https://github.com/shubhamkmr47/Helikar/commit/d58f18a7f4e047f8db340e990c7100d2f058e59d simple, grouped and stacked bar chart] || <center><span style="color:green">✔</span></center>
 |-
 | [https://github.com/shubhamkmr47/Helikar/commit/f09b7cf5cae3f453691633cd6f6abd55b17a746d scatterplot with linear, exponential, logarithmic and polynomial trendlines] || <center><span style="color:green">✔</span></center>
 |-
