@@ -46,15 +46,15 @@ As of now you can signup with your email address and use this app. Since the cod
 #### Phase-II
 > 14th June 2018 - 13th July 2018
 
-The code base of this application was earlier written in React 13 so Mr.Achilles asked me to convert the whole code to React 16 and all the dependent libraries to their latest version. I started exploring React-Code-Mod to convert the code but that wasn't helpful for this project. So I started converting each component individually.(Commit [f296291](https://github.com/tejasavkhattar/StatisticalPlatform/commit/f296291ecc8356ae834f7853488e76545d66f4f8)). I had never worked on React 13 and everything seemed very different at first, but with time everything became easy. After the conversion still few feactures werent working as there were dependent API methods which had changed. It took me time to figure those breakpoints. in this phase I also worked on designing the UI for the Signin and Signup page. (Commit [4011808](https://github.com/tejasavkhattar/StatisticalPlatform/commit/40118088245c0e6e4277ccc08f7a5855ba5a3930)) 
+The code base of this application was earlier written in React 13 so Mr.Achilles asked me to convert the whole code to React 16 and all the dependent libraries to their latest version. I started exploring React-Code-Mod to convert the code but that wasn't helpful for this project. So I started converting each component individually.(Commit [f296291](https://github.com/HelikarLab/StatisticalPlatform/commit/f296291ecc8356ae834f7853488e76545d66f4f8)). I had never worked on React 13 and everything seemed very different at first, but with time everything became easy. After the conversion, still few features weren't working as there were dependent API methods which had changed. It took me time to figure those breakpoints. in this phase, I also worked on designing the UI for the Signin and Signup page. (Commit [4011808](https://github.com/tejasavkhattar/StatisticalPlatform/commit/40118088245c0e6e4277ccc08f7a5855ba5a3930)) 
 ![Signup](https://github.com/tejasavkhattar/StatisticalPlatform/blob/develop/StatisticalPlatform/StatisticalPlatform/static/image/signup.png)
-![Signin](https://github.com/tejasavkhattar/StatisticalPlatform/blob/develop/StatisticalPlatform/StatisticalPlatform/static/image/signin.png)
+![Signin](https://github.com/HelikarLab/StatisticalPlatform/blob/develop/StatisticalPlatform/StatisticalPlatform/static/image/signin.png)
 The React fronted for these pages use Axios to communicate with the Django API. Also this project uses client-side Routing which was implemented with the help of React Router v4. 
 
 #### Phase-III
 > 14th July 2018 - 14th August 2018
 
-This was the most exciting phase as I had to develop five new functions. The functions were implemeted in the following way.
+This was the most exciting phase as I had to develop five new functions. The functions were implemented in the following way.
 1. First data is imported into the app using the read.csv function from R and displayed using Handsontable.js User also has the option to add new rows or edit data in the application itself before analysis.
 2. The user can select the type of analysis to be done from the Navbar and select the input variables.
 3. When user selects the type of analysis the data is sent to the opencpu R server for analysis.
