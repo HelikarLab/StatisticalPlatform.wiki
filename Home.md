@@ -12,7 +12,8 @@ List of contribution can be found [here](https://github.com/HelikarLab/Statistic
 
 ### Google Summer of Code 2018
 
-***
+*** 
+
 * [Overview ](#overview)
 * [Work this Summer ](#work-this-summer)
 * [Future Work ](#future-work)
