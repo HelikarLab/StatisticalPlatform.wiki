@@ -5,7 +5,7 @@
 ## Google Sumer of Code
 ![GSOC](https://cdn-images-1.medium.com/max/1600/1*IAXnLarXiPnWDWm19OGvyQ.png)
 
-### Google Summer of Code 2015
+### Google Summer of Code 2016
 
 ***
 List of contribution can be found [here](https://github.com/HelikarLab/StatisticalPlatform/wiki/Interactive-Platform-for-Statistical-Computing).
