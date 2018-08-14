@@ -14,6 +14,10 @@ List of contribution can be found [here](https://github.com/HelikarLab/Statistic
 
 *** 
 
+<p align="right" font-style="bold">
+  by Tejasav Khattar
+</p>
+
 * [Overview ](#overview)
 * [Work this Summer ](#work-this-summer)
 * [Future Work ](#future-work)
